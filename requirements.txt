@@ -1,0 +1,10 @@
+transformers
+langgraph 
+flask
+pillow
+torch
+torchvision
+accelerate
+uvicorn
+markdown 
+xhtml2pdf

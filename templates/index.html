@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Medical AI Diagnostic System</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/static/style.css" />
+
+    <!-- Marked.js -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+
+        <!-- LEFT LOGO -->
+        <div class="topbar-logo">
+            <img src="/static/logo.png" alt="Logo" />
+        </div>
+
+        <!-- TITLE -->
+        <div class="topbar-title">
+            🩺 Medical AI Diagnostic System
+        </div>
+
+    </header>
+
+    <div class="container">
+
+        <h1>Bring your own hospital, wherever you are</h1>
+
+        <textarea
+            id="message"
+            placeholder="Describe patient symptoms, duration, triggers, medications, and observations..."
+        ></textarea>
+
+        <button id="analyzeBtn" onclick="runAgents()">
+            Analyze Patient
+        </button>
+
+        <!-- EXPORT BUTTON -->
+        <button id="exportBtn" onclick="exportReport()" style="display:none;">
+            Export Technical Report
+        </button>
+
+        <div id="loading"></div>
+
+        <div id="output"></div>
+
+    </div>
+
+    <!-- JS -->
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
